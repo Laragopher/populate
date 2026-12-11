@@ -226,7 +226,7 @@ Set `APP_BASE_PATH` to a temporary folder so the continue file does not land in 
 
 ### Fixed bugs
 
-PR: not opened for any of them.
+Upstream PRs on Laragear/Populate (base `2.x`): [#6](https://github.com/Laragear/Populate/pull/6) S1, S5, S7; [#7](https://github.com/Laragear/Populate/pull/7) S2, S3; [#8](https://github.com/Laragear/Populate/pull/8) S4; [#9](https://github.com/Laragear/Populate/pull/9) S8; [#10](https://github.com/Laragear/Populate/pull/10) S10; [#11](https://github.com/Laragear/Populate/pull/11) S6, S11, S13 (README note). S9 and S12 have no PR.
 
 | Bug | PHP behavior | Go behavior |
 |---|---|---|
